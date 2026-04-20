@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang cá nhân - Bbang Pizza</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./public/css/style.css">
+</head>
+<body class="bg-light">
+
+    <header class="navbar">
+        <div class="logo">Bbang Pizza.</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Trang chủ</a></li>
+                <li><a href="index.html#menu">Thực đơn</a></li>
+                <li><a href="cart.html">Giỏ hàng</a></li>
+            </ul>
+        </nav>
+        <div class="user-greeting">
+            <span>Xin chào, Bằng đẹp trai!</span>
+        </div>
+    </header>
+
+    <section class="profile-section section-padding">
+        <div class="profile-container">
+            
+            <aside class="profile-sidebar">
+                <div class="user-avatar-section">
+                    <div class="avatar-circle">B</div>
+                    <h3>Trần Hữu Bằng</h3>
+                    <p class="membership-tier">Thành viên Vàng 🌟</p>
+                </div>
+                <ul class="profile-menu">
+                    <li><a href="#" class="active">Thông tin tài khoản</a></li>
+                    <li><a href="#">Lịch sử mua hàng</a></li>
+                    <li><a href="#">Kho Voucher của tôi</a></li>
+                    <li><a href="#">Đổi mật khẩu</a></li>
+                    <li><a href="login.html" class="logout-btn">Đăng xuất</a></li>
+                </ul>
+            </aside>
+
+            <main class="profile-content">
+                <div class="content-header">
+                    <h2>Hồ Sơ Của Tôi</h2>
+                    <p>Quản lý thông tin bảo mật và địa chỉ giao hàng để nhận deal hời nhanh chóng.</p>
+                </div>
+
+                <form class="profile-form">
+                    <div class="form-row">
+                        <div class="input-group">
+                            <label for="fullname">Họ và tên</label>
+                            <input type="text" id="fullname" value="Trần Hữu Bằng">
+                        </div>
+                        <div class="input-group">
+                            <label for="age">Tuổi</label>
+                            <input type="number" id="age" value="22">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="input-group">
+                            <label for="phone">Số điện thoại</label>
+                            <input type="tel" id="phone" value="0987 654 321">
+                        </div>
+                        <div class="input-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" value="bangdeptrai@fpt.edu.vn" disabled>
+                            <small class="help-text">Email không thể thay đổi.</small>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="address">Địa chỉ giao hàng mặc định</label>
+                        <textarea id="address" rows="3">Đồng Tháp</textarea>
+                    </div>
+
+                    <div class="form-actions-profile">
+                        <button type="submit" class="btn-save">Lưu Thay Đổi</button>
+                    </div>
+                </form>
+            </main>
+
+        </div>
+    </section>
+
+<footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h4>Bbang Pizza.</h4>
+                <p>Mang hương vị Ý nguyên bản đến bàn ăn của bạn, với sự tận tâm trong từng nguyên liệu và kỹ thuật ủ bột thủ công.</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Khám Phá</h4>
+                <ul>
+                    <li><a href="#hero">Về Chúng Tôi</a></li>
+                    <li><a href="#menu">Thực Đơn</a></li>
+                    <li><a href="#">Đặt Bàn</a></li>
+                    <li><a href="#">Tuyển Dụng</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Liên Hệ</h4>
+                <p> 123 Đường ABC, Quận 1, TP.HCM</p>
+                <p>1900 xxxx</p>
+                <p>hello@bbangpizza.com</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Nhận Ưu Đãi</h4>
+                <p>Để lại email để không bỏ lỡ những voucher hấp dẫn và món mới từ bếp trưởng.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Nhập email của bạn..." required>
+                    <button type="submit">Gửi</button>
+                </form>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 Bbang Pizza. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

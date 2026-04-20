@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng ký thành viên - Bbang Pizza</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./public/css/style.css">
+</head>
+<body>
+
+    <div class="register-container">
+        <div class="register-image">
+            <div class="image-overlay">
+                <h2>Trở thành <br>nhà sành ăn.</h2>
+                <p>"Gia nhập cộng đồng Bbang Pizza để khám phá nghệ thuật ẩm thực nguyên bản."</p>
+            </div>
+        </div>
+
+        <div class="register-form-wrapper">
+            <a href="index.html" class="back-home">← Về trang chủ</a>
+            
+            <div class="register-form-container">
+                <h2>Tạo tài khoản</h2>
+                <p class="subtitle">Hoàn thiện thông tin bên dưới để bắt đầu hành trình vị giác của bạn.</p>
+
+                <form class="register-form">
+                    <div class="form-row">
+                        <div class="input-group">
+                            <label for="fullname">Họ và tên</label>
+                            <input type="text" id="fullname" placeholder="VD: Trần Hữu Bằng" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="phone">Số điện thoại</label>
+                            <input type="tel" id="phone" placeholder="09xx xxx xxx" required>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="Nhập email của bạn..." required>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="password">Mật khẩu</label>
+                        <input type="password" id="password" placeholder="Tạo mật khẩu (ít nhất 8 ký tự)" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="confirm-password">Xác nhận mật khẩu</label>
+                        <input type="password" id="confirm-password" placeholder="Nhập lại mật khẩu" required>
+                    </div>
+                    
+                    <div class="form-actions">
+                        <label class="terms-checkbox">
+                            <input type="checkbox" required> Tôi đồng ý với các <a href="#">Điều khoản dịch vụ</a> và <a href="#">Chính sách bảo mật</a>.
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn-register">Đăng Ký Ngay</button>
+                </form>
+
+                <p class="login-link">Đã có tài khoản? <a href="login.html">Đăng nhập tại đây</a></p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

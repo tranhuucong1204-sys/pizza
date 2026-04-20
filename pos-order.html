@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản lý Đơn hàng - Bbang Pizza POS</title>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./public/css/style.css">
+</head>
+<body class="pos-body">
+
+    <div class="pos-layout">
+        
+        <aside class="pos-side-nav">
+            <div class="pos-nav-logo">BP.</div>
+            <ul class="pos-nav-menu">
+                <li><a href="pos.html" title="Bán hàng">🛒</a></li>
+                <li><a href="pos-order.html" class="active" title="Đơn hàng">📋</a></li>
+                <li><a href="#" title="Khách hàng">👥</a></li>
+                <li><a href="#" title="Báo cáo">📊</a></li>
+            </ul>
+            <div class="pos-nav-bottom">
+                <a href="index.html" title="Thoát">🚪</a>
+            </div>
+        </aside>
+
+        <main class="pos-main">
+            <header class="pos-header">
+                <div class="pos-brand">Quản lý Đơn hàng</div>
+                <div class="pos-staff">
+                    <span class="staff-role">Thu ngân / Quản lý:</span>
+                    <span class="staff-name">Bằng đẹp trai</span>
+                </div>
+            </header>
+
+            <div class="kanban-board">
+                <div class="kanban-column">
+                    <div class="kanban-header warning">
+                        <h3>Mới tiếp nhận <span>(2)</span></h3>
+                    </div>
+                    <div class="kanban-cards">
+                        <div class="order-card">
+                            <div class="order-card-header">
+                                <strong>#1025</strong>
+                                <span class="badge type-dine-in">Ăn tại bàn - Bàn 05</span>
+                            </div>
+                            <div class="order-time">18:20 (2 phút trước)</div>
+                            <ul class="order-items-list">
+                                <li><span class="qty">x1</span> Burrata Margherita</li>
+                                <li><span class="qty">x2</span> Trà đào cam sả</li>
+                            </ul>
+                            <div class="order-actions">
+                                <button class="btn-process">Bắt đầu làm</button>
+                            </div>
+                        </div>
+
+                        <div class="order-card">
+                            <div class="order-card-header">
+                                <strong>#1026</strong>
+                                <span class="badge type-takeaway">Mang đi</span>
+                            </div>
+                            <div class="order-time">18:21 (1 phút trước)</div>
+                            <ul class="order-items-list">
+                                <li><span class="qty">x2</span> 4 Cheese Pizza</li>
+                                <li class="note">Ghi chú: Cắt làm 6 miếng</li>
+                            </ul>
+                            <div class="order-actions">
+                                <button class="btn-process">Bắt đầu làm</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="kanban-column">
+                    <div class="kanban-header processing">
+                        <h3>Đang chế biến <span>(1)</span></h3>
+                    </div>
+                    <div class="kanban-cards">
+                        <div class="order-card active-card">
+                            <div class="order-card-header">
+                                <strong>#1024</strong>
+                                <span class="badge type-takeaway">Mang đi</span>
+                            </div>
+                            <div class="order-time">18:10 (12 phút trước)</div>
+                            <ul class="order-items-list">
+                                <li><span class="qty">x1</span> Margherita</li>
+                                <li><span class="qty">x2</span> Coca Cola</li>
+                            </ul>
+                            <div class="order-actions">
+                                <button class="btn-done">Hoàn thành món</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="kanban-column">
+                    <div class="kanban-header success">
+                        <h3>Sẵn sàng giao <span>(1)</span></h3>
+                    </div>
+                    <div class="kanban-cards">
+                         <div class="order-card completed-card">
+                            <div class="order-card-header">
+                                <strong>#1023</strong>
+                                <span class="badge type-dine-in">Ăn tại bàn - Bàn 12</span>
+                            </div>
+                            <div class="order-time">18:00 (Đã xong)</div>
+                            <ul class="order-items-list">
+                                <li><span class="qty">x1</span> Prosciutto</li>
+                            </ul>
+                            <div class="order-actions">
+                                <button class="btn-clear">Đóng đơn</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+</body>
+</html>

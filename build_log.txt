@@ -1,0 +1,30 @@
+
+> susan-coffe@0.1.0 build
+> next build
+
+▲ Next.js 16.2.1 (Turbopack)
+- Environments: .env.local
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 3.4s
+  Running TypeScript ...
+  Finished TypeScript in 247ms ...
+  Collecting page data using 15 workers ...
+  Generating static pages using 15 workers (0/16) ...
+Fetch API Products Error: Error: Dynamic server usage: Route / couldn't be rendered statically because it used revalidate: 0 fetch http://localhost:3000/api/products /. See more info here: https://nextjs.org/docs/messages/dynamic-server-error
+    at v (C:\ASM1-HTML-CSS\pizza.ngon\.next\server\chunks\ssr\[root-of-the-server]__0ngiev5._.js:8:82518)
+    at <unknown> (C:\ASM1-HTML-CSS\pizza.ngon\.next\server\chunks\ssr\[root-of-the-server]__0ngiev5._.js:17:13228)
+    at <unknown> (C:\ASM1-HTML-CSS\pizza.ngon\.next\server\chunks\ssr\[root-of-the-server]__0ngiev5._.js:1:30866)
+    at <unknown> (C:\ASM1-HTML-CSS\pizza.ngon\.next\server\chunks\ssr\[root-of-the-server]__0ngiev5._.js:1:30394) {
+  description: "Route / couldn't be rendered statically because it used revalidate: 0 fetch http://localhost:3000/api/products /. See more info here: https://nextjs.org/docs/messages/dynamic-server-error",
+  digest: 'DYNAMIC_SERVER_USAGE'
+}
+  Generating static pages using 15 workers (4/16) 
+  Generating static pages using 15 workers (8/16) 
+Error occurred prerendering page "/staff". Read more: https://nextjs.org/docs/messages/prerender-error
+Error: The `style` prop expects a mapping from style properties to values, not a string. For example, style={{marginRight: spacing + 'em'}} when using JSX.
+    at ignore-listed frames {
+  digest: '3369096228'
+}
+Export encountered an error on /staff/page: /staff, exiting the build.
+⨯ Next.js build worker exited with code: 1 and signal: null

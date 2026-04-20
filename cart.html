@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giỏ hàng - Bbang Pizza</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./public/css/style.css">
+</head>
+<body class="bg-light">
+
+    <header class="navbar">
+        <div class="logo">Bbang Pizza.</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Trang chủ</a></li>
+                <li><a href="index.html#menu">Thực đơn</a></li>
+                <li><a href="login.html">Đăng nhập</a></li>
+            </ul>
+        </nav>
+        <button class="btn-reserve">Đặt Bàn</button>
+    </header>
+
+    <section class="cart-section section-padding">
+        <div class="cart-header">
+            <h2>Giỏ hàng của bạn</h2>
+            <p>Bạn đang có 2 sản phẩm trong giỏ.</p>
+        </div>
+
+        <div class="cart-container">
+            <div class="cart-items">
+                <div class="cart-item">
+                    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=300&auto=format&fit=crop" alt="Margherita">
+                    <div class="item-details">
+                        <h3>Burrata Margherita</h3>
+                        <p class="item-note">Đế mỏng, Không hành tây</p>
+                        <span class="price">250.000đ</span>
+                    </div>
+                    <div class="item-actions">
+                        <div class="quantity-control">
+                            <button class="qty-btn">-</button>
+                            <input type="number" value="1" min="1" class="qty-input">
+                            <button class="qty-btn">+</button>
+                        </div>
+                        <button class="remove-btn">Xóa</button>
+                    </div>
+                </div>
+
+                <div class="cart-item">
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=80&w=300&auto=format&fit=crop" alt="4 Cheese">
+                    <div class="item-details">
+                        <h3>4 Cheese Pizza</h3>
+                        <p class="item-note">Thêm phô mai phủ (+30.000đ)</p>
+                        <span class="price">320.000đ</span>
+                    </div>
+                    <div class="item-actions">
+                        <div class="quantity-control">
+                            <button class="qty-btn">-</button>
+                            <input type="number" value="1" min="1" class="qty-input">
+                            <button class="qty-btn">+</button>
+                        </div>
+                        <button class="remove-btn">Xóa</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cart-summary">
+                <h3>Tổng đơn hàng</h3>
+                
+                <div class="voucher-box">
+                    <input type="text" placeholder="Nhập mã ưu đãi (nếu có)">
+                    <button class="btn-apply">Áp dụng</button>
+                </div>
+
+                <div class="summary-row">
+                    <span>Tạm tính</span>
+                    <span>570.000đ</span>
+                </div>
+                <div class="summary-row discount-row">
+                    <span>Giảm giá</span>
+                    <span>- 0đ</span>
+                </div>
+                <div class="summary-row">
+                    <span>Phí giao hàng</span>
+                    <span>30.000đ</span>
+                </div>
+                
+                <div class="divider"></div>
+
+                <div class="summary-row total-row">
+                    <span>Tổng cộng</span>
+                    <span>600.000đ</span>
+                </div>
+
+                <button class="btn-checkout">Tiến hành thanh toán</button>
+                <a href="index.html#menu" class="continue-shopping">← Tiếp tục mua sắm</a>
+            </div>
+        </div>
+    </section>
+<footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h4>Bbang Pizza.</h4>
+                <p>Mang hương vị Ý nguyên bản đến bàn ăn của bạn, với sự tận tâm trong từng nguyên liệu và kỹ thuật ủ bột thủ công.</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Khám Phá</h4>
+                <ul>
+                    <li><a href="#hero">Về Chúng Tôi</a></li>
+                    <li><a href="#menu">Thực Đơn</a></li>
+                    <li><a href="#">Đặt Bàn</a></li>
+                    <li><a href="#">Tuyển Dụng</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Liên Hệ</h4>
+                <p> 123 Đường ABC, Quận 1, TP.HCM</p>
+                <p>1900 xxxx</p>
+                <p>hello@bbangpizza.com</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Nhận Ưu Đãi</h4>
+                <p>Để lại email để không bỏ lỡ những voucher hấp dẫn và món mới từ bếp trưởng.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Nhập email của bạn..." required>
+                    <button type="submit">Gửi</button>
+                </form>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 Bbang Pizza. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

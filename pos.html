@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hệ thống POS - Bbang Pizza</title>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./public/css/style.css">
+</head>
+<body class="pos-body">
+
+    <div class="pos-layout">
+        <main class="pos-main">
+            <header class="pos-header">
+                <div class="pos-brand">Bbang Pizza POS</div>
+                <div class="pos-search">
+                    <input type="text" placeholder="🔍 Nhập tên món hoặc mã...">
+                </div>
+                <div class="pos-staff">
+                    <span class="staff-role">Thu ngân ca sáng:</span>
+                    <span class="staff-name">Bằng đẹp trai</span>
+                </div>
+            </header>
+
+            <div class="pos-categories">
+                <button class="cat-btn active">🍕 Pizza</button>
+                <button class="cat-btn">🍝 Mỳ Ý</button>
+                <button class="cat-btn">🥗 Khai vị</button>
+                <button class="cat-btn">🍹 Đồ uống</button>
+            </div>
+
+            <div class="pos-products">
+                <div class="pos-item">
+                    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=200&auto=format&fit=crop" alt="Margherita">
+                    <div class="pos-item-info">
+                        <h4>Margherita</h4>
+                        <span class="pos-item-price">250.000đ</span>
+                    </div>
+                </div>
+                <div class="pos-item">
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=80&w=200&auto=format&fit=crop" alt="4 Cheese">
+                    <div class="pos-item-info">
+                        <h4>4 Cheese Pizza</h4>
+                        <span class="pos-item-price">290.000đ</span>
+                    </div>
+                </div>
+                <div class="pos-item">
+                    <img src="https://images.unsplash.com/photo-1590947132387-155cc02f3212?q=80&w=200&auto=format&fit=crop" alt="Prosciutto">
+                    <div class="pos-item-info">
+                        <h4>Prosciutto</h4>
+                        <span class="pos-item-price">320.000đ</span>
+                    </div>
+                </div>
+                <div class="pos-item">
+                    <img src="https://images.unsplash.com/photo-1622483767028-3f66f32aef97?q=80&w=200&auto=format&fit=crop" alt="Cola">
+                    <div class="pos-item-info">
+                        <h4>Coca Cola</h4>
+                        <span class="pos-item-price">30.000đ</span>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <aside class="pos-sidebar">
+            <div class="ticket-header">
+                <h3>Đơn hàng #1024</h3>
+                <div class="ticket-type">
+                    <button class="type-btn active">Ăn tại bàn</button>
+                    <button class="type-btn">Mang đi</button>
+                </div>
+            </div>
+
+            <div class="ticket-items">
+                <div class="ticket-row">
+                    <div class="ticket-item-name">
+                        <span class="qty">x1</span> Margherita
+                    </div>
+                    <div class="ticket-item-price">250.000đ</div>
+                </div>
+                <div class="ticket-row">
+                    <div class="ticket-item-name">
+                        <span class="qty">x2</span> Coca Cola
+                    </div>
+                    <div class="ticket-item-price">60.000đ</div>
+                </div>
+            </div>
+
+            <div class="ticket-summary">
+                <div class="summary-line">
+                    <span>Tạm tính</span>
+                    <span>310.000đ</span>
+                </div>
+                <div class="summary-line">
+                    <span>VAT (8%)</span>
+                    <span>24.800đ</span>
+                </div>
+                <div class="summary-line total-line">
+                    <span>Tổng thanh toán</span>
+                    <span>334.800đ</span>
+                </div>
+            </div>
+
+            <div class="ticket-actions">
+                <button class="btn-cancel">Hủy Đơn</button>
+                <button class="btn-pay">THANH TOÁN</button>
+            </div>
+        </aside>
+    </div>
+
+</body>
+</html>

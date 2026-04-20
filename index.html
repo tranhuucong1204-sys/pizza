@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bbang Pizza - Hương Vị Nguyên Bản</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./public/css/style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">Bbang Pizza.</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#hero">Trang chủ</a></li>
+                <li><a href="#story">Câu chuyện</a></li>
+                <li><a href="#menu">Thực đơn</a></li>
+                <li><a href="#promotions">Ưu đãi</a></li>
+            </ul>
+        </nav>
+
+        <div class="nav-actions">
+            <a href="login.html" class="action-link">👤 Đăng nhập</a>
+            <a href="cart.html" class="action-link">🛒 Giỏ hàng <span class="cart-count">(2)</span></a>
+            <button class="btn-reserve">Đặt Bàn</button>
+        </div>
+    </header>
+
+    <section id="hero">
+        <div class="hero-content">
+            <h1>Tinh hoa nghệ thuật <br> <span>từ lò gạch nung</span></h1>
+            <p>Trải nghiệm hương vị Ý đích thực ngay tại Việt Nam.</p>
+            <a href="#menu" class="btn-primary" style="text-decoration: none; display: inline-block;">Khám Phá Thực
+                Đơn</a>
+        </div>
+    </section>
+
+    <section id="story" class="section-padding">
+        <div class="story-container">
+            <div class="story-text">
+                <h2>Hành trình của vị giác</h2>
+                <p>Chúng tôi tin rằng, một chiếc pizza ngon không chỉ đến từ nguyên liệu thượng hạng, mà còn từ sự tỉ mỉ
+                    của người nghệ nhân. Bột được ủ chậm 48 giờ, phô mai tự làm tươi mỗi ngày, tất cả hòa quyện tạo nên
+                    một tác phẩm nghệ thuật trên bàn ăn.</p>
+            </div>
+            <div class="story-image">
+                <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?q=80&w=1000&auto=format&fit=crop"
+                    alt="Làm pizza thủ công">
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="section-padding bg-light">
+        <div class="text-center">
+            <h2>Món Ăn Nổi Bật</h2>
+        </div>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=800&auto=format&fit=crop"
+                    alt="Margherita">
+                <h3>Burrata Margherita</h3>
+                <p>Phô mai Burrata tươi, sốt cà chua San Marzano, lá húng quế.</p>
+                <div class="menu-action-row">
+                    <span class="price">250.000đ</span>
+                    <button class="btn-add-cart">Thêm +</button>
+                </div>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=80&w=800&auto=format&fit=crop"
+                    alt="4 Cheese">
+                <h3>4 Cheese Pizza</h3>
+                <p>Sự kết hợp hoàn hảo của Mozzarella, Parmesan, Gorgonzola, và Ricotta.</p>
+                <div class="menu-action-row">
+                    <span class="price">290.000đ</span>
+                    <button class="btn-add-cart">Thêm +</button>
+                </div>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1590947132387-155cc02f3212?q=80&w=800&auto=format&fit=crop"
+                    alt="Parma Ham">
+                <h3>Prosciutto Margherita</h3>
+                <p>Thịt heo muối Ý, rau arugula tươi, phô mai Mozzarella.</p>
+                <div class="menu-action-row">
+                    <span class="price">320.000đ</span>
+                    <button class="btn-add-cart">Thêm +</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="promotions" class="section-padding">
+        <div class="text-center">
+            <h2>Ưu Đãi Đặc Quyền</h2>
+            <p style="color: #666; margin-top: 10px;">Săn deal hời mỗi ngày, tận hưởng niềm vui trọn vẹn.</p>
+        </div>
+        <div class="promo-grid">
+            <div class="promo-card">
+                <div class="promo-badge">-20%</div>
+                <div class="promo-content">
+                    <h3>Combo Tình Yêu</h3>
+                    <p>1 Pizza Size M + 2 Nước ngọt + 1 Salad</p>
+                    <div class="promo-price">
+                        <span class="old-price">350.000đ</span>
+                        <span class="new-price">280.000đ</span>
+                    </div>
+                    <button class="btn-primary btn-sm">Lấy Mã Ngay</button>
+                </div>
+            </div>
+            <div class="promo-card bg-dark">
+                <div class="promo-badge" style="background: #f39c12;">Freeship</div>
+                <div class="promo-content text-light">
+                    <h3>Trưa Nay Ăn Gì?</h3>
+                    <p>Miễn phí giao hàng cho mọi đơn hàng đặt trước 11h trưa.</p>
+                    <div class="promo-code-box">
+                        <span class="code">TRUAVUI</span>
+                        <button class="btn-copy">Sao chép</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="section-padding bg-light">
+        <div class="features-grid">
+            <div class="feature-item">
+                <div class="feature-icon">🛵</div>
+                <h3>Giao Hàng Siêu Tốc</h3>
+                <p>Nhanh chóng và tiện lợi. Pizza vẫn còn nóng hổi, phô mai vẫn kéo sợi khi đến tay bạn.</p>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">🌿</div>
+                <h3>Nguyên Liệu Tươi Mới</h3>
+                <p>Nói không với đồ đông lạnh. Thực phẩm được chuẩn bị và sử dụng hết trong ngày.</p>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">💳</div>
+                <h3>Thanh Toán Linh Hoạt</h3>
+                <p>Hỗ trợ đa dạng phương thức thanh toán từ thẻ tín dụng, ví điện tử đến tiền mặt (COD).</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="section-padding">
+        <div class="text-center">
+            <h2>Khách Hàng Nói Gì?</h2>
+        </div>
+        <div class="testimonial-grid">
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p class="review-text">"Website đặt hàng cực kỳ nhanh và mượt mà. Vừa áp được mã giảm giá lại vừa được
+                    giao hàng miễn phí. Sẽ ủng hộ dài dài!"</p>
+                <div class="reviewer">
+                    <div class="reviewer-avatar">A</div>
+                    <div>
+                        <h4>Anh Tuấn</h4>
+                        <span>Thực khách thường xuyên</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p class="review-text">"Đế bánh mỏng giòn đúng chuẩn Ý, phô mai ngập tràn. Nhân viên giao hàng rất lịch
+                    sự. 10 điểm không có nhưng."</p>
+                <div class="reviewer">
+                    <div class="reviewer-avatar" style="background: #3498db;">M</div>
+                    <div>
+                        <h4>Mai Liên</h4>
+                        <span>Food Reviewer</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h4>Bbang Pizza.</h4>
+                <p>Mang hương vị Ý nguyên bản đến bàn ăn của bạn, với sự tận tâm trong từng nguyên liệu và kỹ thuật ủ
+                    bột thủ công.</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Khám Phá</h4>
+                <ul>
+                    <li><a href="#hero">Trang Chủ</a></li>
+                    <li><a href="#menu">Thực Đơn</a></li>
+                    <li><a href="cart.html">Giỏ Hàng Của Tôi</a></li>
+                    <li><a href="profile.html">Hồ Sơ Của Tôi</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Hệ Thống Nội Bộ</h4>
+                <ul>
+                    <li><a href="pos.html">Màn Hình Thu Ngân (POS)</a></li>
+                    <li><a href="pos-order.html">Màn Hình Quản Lý Bếp</a></li>
+                    <li><a href="success.html">Trang Đặt Hàng Demo</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Nhận Ưu Đãi</h4>
+                <p>Để lại email để không bỏ lỡ những voucher hấp dẫn.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Nhập email..." required>
+                    <button type="submit">Gửi</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Bbang Pizza. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
